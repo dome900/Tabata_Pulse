@@ -1,0 +1,20 @@
+# File e cartelle generate da Flutter/Dart
+.dart_tool/
+.packages
+.pub/
+build/
+
+# Lockfile: per app si può versionare, per package spesso no.
+# Lo teniamo perché questo è un progetto app.
+# pubspec.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Log
+*.log

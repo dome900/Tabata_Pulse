@@ -1,0 +1,7 @@
+# Regole di lint (qualità del codice) consigliate dal team Flutter.
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Regola utile per mantenere il codice leggibile in team.
+    prefer_single_quotes: true
